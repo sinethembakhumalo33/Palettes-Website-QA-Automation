@@ -1,0 +1,40 @@
+﻿Evidence ID,Test Case,Screenshot Filename,Folder Location,Testing Purpose,Evidence Status
+EV-001,TC003 - Contact Form,tc003_animation_completion.png,screenshots/TC003_Contact_Form/Animation/tc003_animation_completion.png,Contact form entrance animation behaviour,Captured
+EV-002,TC003 - Contact Form,tc003_complete_container.png,screenshots/TC003_Contact_Form/Field_Inspection/tc003_complete_container.png,Contact form container inspection,Captured
+EV-003,TC003 - Contact Form,tc003_contact_fields.png,screenshots/TC003_Contact_Form/Field_Inspection/tc003_contact_fields.png,Contact form field visibility and inspection,Captured
+EV-004,TC003 - Contact Form,tc003_horizontal_position.png,screenshots/TC003_Contact_Form/Field_Inspection/tc003_horizontal_position.png,Contact form horizontal positioning,Captured
+EV-005,TC003 - Contact Form,tc003_contact_form_entry.png,screenshots/TC003_Contact_Form/Form_Entry/tc003_contact_form_entry.png,Contact form test data entry without submission,Captured
+EV-006,TC004 - FAQ,tc004_faq_expand_collapse.png,screenshots/TC004_FAQ/tc004_faq_expand_collapse.png,FAQ questions expand and collapse functionality,Captured
+EV-007,TC005 - App Downloads,tc005_app_store_links.png,screenshots/TC005_App_Downloads/tc005_app_store_links.png,App Store download link inspection,Captured
+EV-008,TC005 - App Downloads,tc005_consumer_google_play.png,screenshots/TC005_App_Downloads/tc005_consumer_google_play.png,Consumer Google Play destination verification,Captured
+EV-009,TC005 - App Downloads,tc005_download_modal.png,screenshots/TC005_App_Downloads/tc005_download_modal.png,Download modal opening and visibility,Captured
+EV-010,TC005 - App Downloads,tc005_google_play_diagnostic.png,screenshots/TC005_App_Downloads/tc005_google_play_diagnostic.png,Google Play link interaction diagnostic,Captured
+EV-011,TC005 - App Downloads,tc005_professional_app_store.png,screenshots/TC005_App_Downloads/tc005_professional_app_store.png,Professional App Store destination verification,Captured
+EV-012,TC005 - App Downloads,tc005_professional_google_play.png,screenshots/TC005_App_Downloads/tc005_professional_google_play.png,Professional Google Play destination verification,Captured
+EV-013,TC006 - Responsive Testing,tc006_desktop.png,screenshots/TC006_Responsive/Desktop/tc006_desktop.png,Desktop viewport and responsive layout,Captured
+EV-014,TC006 - Responsive Testing,tc006_desktop_button_layout.png,screenshots/TC006_Responsive/Desktop/tc006_desktop_button_layout.png,Desktop button layout,Captured
+EV-015,TC006 - Responsive Testing,tc006_desktop_contact_button.png,screenshots/TC006_Responsive/Desktop/tc006_desktop_contact_button.png,Desktop contact submit button visibility and enabled state,Captured
+EV-016,TC006 - Responsive Testing,tc006_desktop_contact_form.png,screenshots/TC006_Responsive/Desktop/tc006_desktop_contact_form.png,Desktop contact form layout,Captured
+EV-017,TC006 - Responsive Testing,tc006_desktop_heading_layout.png,screenshots/TC006_Responsive/Desktop/tc006_desktop_heading_layout.png,Desktop heading layout,Captured
+EV-018,TC006 - Responsive Testing,tc006_desktop_image_layout.png,screenshots/TC006_Responsive/Desktop/tc006_desktop_image_layout.png,Desktop visible image layout,Captured
+EV-019,TC006 - Responsive Testing,tc006_desktop_navigation_layout.png,screenshots/TC006_Responsive/Desktop/tc006_desktop_navigation_layout.png,Desktop navigation layout,Captured
+EV-020,TC006 - Responsive Testing,tc006_menu_closed_diagnostic.png,screenshots/TC006_Responsive/Mobile/tc006_menu_closed_diagnostic.png,Mobile menu closed diagnostic,Captured
+EV-021,TC006 - Responsive Testing,tc006_menu_open_diagnostic.png,screenshots/TC006_Responsive/Mobile/tc006_menu_open_diagnostic.png,Mobile menu open diagnostic,Captured
+EV-022,TC006 - Responsive Testing,tc006_mobile_about_navigation.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_about_navigation.png,Mobile ABOUT navigation,Captured
+EV-023,TC006 - Responsive Testing,tc006_mobile_button_layout.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_button_layout.png,Mobile button layout,Captured
+EV-024,TC006 - Responsive Testing,tc006_mobile_contact_form.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_contact_form.png,Mobile contact form layout,Captured
+EV-025,TC006 - Responsive Testing,tc006_mobile_contact_navigation.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_contact_navigation.png,Mobile CONTACT navigation,Captured
+EV-026,TC006 - Responsive Testing,tc006_mobile_diagnostic.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_diagnostic.png,Mobile viewport diagnostic,Captured
+EV-027,TC006 - Responsive Testing,tc006_mobile_emulation.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_emulation.png,Mobile device emulation and viewport verification,Captured
+EV-028,TC006 - Responsive Testing,tc006_mobile_features_navigation.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_features_navigation.png,Mobile FEATURES navigation,Captured
+EV-029,TC006 - Responsive Testing,tc006_mobile_image_layout.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_image_layout.png,Mobile visible image layout,Captured
+EV-030,TC006 - Responsive Testing,tc006_mobile_menu_closed.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_menu_closed.png,Mobile hamburger menu closed state,Captured
+EV-031,TC006 - Responsive Testing,tc006_mobile_menu_open.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_menu_open.png,Mobile hamburger menu open state,Captured
+EV-032,TC006 - Responsive Testing,tc006_mobile_navigation.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_navigation.png,Mobile navigation inspection,Captured
+EV-033,TC006 - Responsive Testing,tc006_mobile_navigation_inspection.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_navigation_inspection.png,Mobile navigation element inspection,Captured
+EV-034,TC006 - Responsive Testing,tc006_mobile_text_layout.png,screenshots/TC006_Responsive/Mobile/tc006_mobile_text_layout.png,Mobile heading and text layout,Captured
+EV-035,TC006 - Responsive Testing,tc006_tablet.png,screenshots/TC006_Responsive/Tablet/tc006_tablet.png,Tablet viewport and responsive layout,Captured
+EV-036,TC006 - Responsive Testing,tc006_tablet_button_layout.png,screenshots/TC006_Responsive/Tablet/tc006_tablet_button_layout.png,Tablet button layout,Captured
+EV-037,TC006 - Responsive Testing,tc006_tablet_contact_form.png,screenshots/TC006_Responsive/Tablet/tc006_tablet_contact_form.png,Tablet contact form layout,Captured
+EV-038,TC006 - Responsive Testing,tc006_tablet_heading_layout.png,screenshots/TC006_Responsive/Tablet/tc006_tablet_heading_layout.png,Tablet heading layout,Captured
+EV-039,TC006 - Responsive Testing,tc006_tablet_image_layout.png,screenshots/TC006_Responsive/Tablet/tc006_tablet_image_layout.png,Tablet visible image layout,Captured
